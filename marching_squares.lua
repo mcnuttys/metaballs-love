@@ -60,12 +60,12 @@ end
 local function compute_anti_node(anti_nodes)
     local n1, n2 = anti_nodes.node1, anti_nodes.node2
 
-    local x, y = (n1.x + n2.x) / 2, (n1.y + n2.y) / 2
+    -- local x, y = (n1.x + n2.x) / 2, (n1.y + n2.y) / 2
 
-    -- local t = ((1 - n1.weight) / (n2.weight - n1.weight))
-    --
-    -- local x = n1.x + (n2.x - n1.x) * t
-    -- local y = n1.y + (n2.y - n1.y) * t
+    local t = ((1 - n1.weight) / (n2.weight - n1.weight))
+
+    local x = n1.x + (n2.x - n1.x) * t
+    local y = n1.y + (n2.y - n1.y) * t
     return x, y
 end
 

@@ -69,7 +69,7 @@ end
 function love.draw()
     -- love.graphics.scale(0.95)
     -- love.graphics.translate(10, 10)
-    marching_squares.draw(false, true)
+    marching_squares.draw(false, false)
 
     -- for _, ball in ipairs(balls) do
     --     love.graphics.push("all")
