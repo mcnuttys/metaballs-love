@@ -10,8 +10,8 @@ function love.load()
 
     shader = love.graphics.newShader('metaballs.glsl')
 
-    marching_squares = require("marching_squares")
-    marching_squares.setup(32)
+    -- marching_squares = require("marching_squares")
+    -- marching_squares.setup(32)
 
     shapes_count = 0
     shapes_types = {}
@@ -81,7 +81,7 @@ function love.update(dt)
         shapes_positions[ball.index] = { ball.x, ball.y }
     end
 
-    marching_squares.update(dt, balls)
+    -- marching_squares.update(dt, balls)
 end
 
 function love.draw()
